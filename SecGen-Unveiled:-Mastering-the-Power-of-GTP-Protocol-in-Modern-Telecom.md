@@ -20,7 +20,7 @@ Firewall Protection: SecGen provides robust GTP firewall solutions to shield tel
 
 Real-Time Threat Detection: SecGen's advanced systems monitor network traffic in real-time, identifying suspicious activities or anomalies within the GTP protocol. This proactive approach allows for immediate threat mitigation.
 
-Compliance and Regulations: SecGen helps organizations ensure that their GTP protocol implementations comply with industry standards and regulations, reducing the risk of non-compliance penalties.
+Compliance and Regulations: SecGen helps organizations ensure that their [GTP ](https://www.youtube.com/watch?v=eFkw_6hU_oo) protocol implementations comply with industry standards and regulations, reducing the risk of non-compliance penalties.
 
 Conclusion:
 
